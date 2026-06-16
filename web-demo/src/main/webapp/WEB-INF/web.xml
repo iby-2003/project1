@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="https://jakarta.ee/xml/ns/jakartaee" xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd" id="WebApp_ID" version="6.0">
+  <display-name>web-demo</display-name>
+  <welcome-file-list>
+    <welcome-file>index.jsp</welcome-file>
+  </welcome-file-list>
+  
+  
+  <servlet>
+  	<servlet-name>home</servlet-name>
+  	<servlet-class>com.training.web.HomeServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  	<servlet-name>home</servlet-name>
+  	<url-pattern>/home</url-pattern>
+  </servlet-mapping>
+  
+   <servlet>
+  	<servlet-name>success</servlet-name>
+  	<servlet-class>com.training.web.success</servlet-class>
+  	</servlet>
+  	<servlet-mapping>
+  	<servlet-name>success</servlet-name>
+  	<url-pattern>/success</url-pattern>
+  </servlet-mapping>
+  
+  
+   <servlet>
+  	<servlet-name>fail</servlet-name>
+  	<servlet-class>com.training.web.fail</servlet-class>
+  	</servlet>
+  	<servlet-mapping>
+  	<servlet-name>fail</servlet-name>
+  	<url-pattern>/fail</url-pattern>
+  </servlet-mapping>
+</web-app>

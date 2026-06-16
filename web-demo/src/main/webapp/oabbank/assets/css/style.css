@@ -1,0 +1,122 @@
+/* OAB Bank - Shared Styles (Premium Banking Theme) */
+/* Color Palette
+   - Deep Navy:  #0b2545
+   - Royal Blue: #1f6feb
+   - Gold Accent: #d4af37
+   - Soft White:  #ffffff
+   - Muted Gray:  #f4f7fb
+*/
+:root{
+  --deep-navy: #0b2545;
+  --royal-blue: #1f6feb;
+  --gold: #d4af37;
+  --white: #ffffff;
+  --muted: #f4f7fb;
+  --glass-bg: rgba(255,255,255,0.06);
+  --card-shadow: 0 8px 30px rgba(11,37,69,0.12);
+  --glass-shadow: 0 6px 18px rgba(11,37,69,0.08);
+  --radius: 12px;
+  --transition: 250ms cubic-bezier(.2,.9,.2,1);
+}
+
+/* Reset & base */
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: 'Poppins', Arial, sans-serif;
+  background: linear-gradient(180deg,var(--muted) 0%, #eef3fb 100%);
+  color:var(--deep-navy);
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--royal-blue);text-decoration:none}
+img{max-width:100%;height:auto;display:block}
+
+/* Layout */
+.oab-container{display:grid;grid-template-columns:260px 1fr;min-height:100vh}
+.oab-header{position:sticky;top:0;z-index:40;background:linear-gradient(90deg,rgba(255,255,255,0.9),rgba(255,255,255,0.85));backdrop-filter:blur(6px);box-shadow:var(--glass-shadow)}
+.oab-header .inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:14px 20px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand .logo{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--royal-blue),var(--deep-navy));display:flex;align-items:center;justify-content:center;color:var(--white);font-weight:700;box-shadow:0 6px 18px rgba(31,111,235,0.18)}
+.brand h1{font-size:18px;margin:0;letter-spacing:0.4px}
+.nav-links{display:flex;gap:18px;align-items:center}
+.nav-links a{padding:8px 12px;border-radius:8px;transition:var(--transition);color:var(--deep-navy);font-weight:500}
+.nav-links a:hover{background:rgba(31,111,235,0.06);transform:translateY(-2px)}
+
+/* Left Sidebar */
+.oab-sidebar{background:linear-gradient(180deg,var(--white),#fbfdff);padding:26px;border-right:1px solid rgba(11,37,69,0.04)}
+.oab-sidebar .menu{display:flex;flex-direction:column;gap:12px}
+.oab-sidebar .menu a{display:flex;gap:12px;align-items:center;padding:10px;border-radius:10px;color:var(--deep-navy);transition:var(--transition)}
+.oab-sidebar .menu a .icon{width:36px;height:36px;border-radius:8px;background:linear-gradient(135deg,rgba(31,111,235,0.08),rgba(11,37,69,0.02));display:inline-flex;align-items:center;justify-content:center}
+.oab-sidebar .menu a:hover{background:linear-gradient(90deg,rgba(31,111,235,0.04),rgba(212,175,55,0.02));transform:translateX(6px)}
+.oab-sidebar .menu a.active{background:linear-gradient(90deg,var(--royal-blue),var(--deep-navy));color:var(--white);box-shadow:var(--card-shadow)}
+.oab-sidebar .menu a.active .icon{background:transparent;color:var(--white)}
+
+/* Main Content */
+.oab-main{padding:28px}
+.hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;background:linear-gradient(180deg,rgba(31,111,235,0.04),rgba(11,37,69,0.02));padding:28px;border-radius:16px;box-shadow:var(--glass-shadow);overflow:hidden}
+.hero .hero-left h2{margin:0;font-size:28px;color:var(--deep-navy)}
+.hero .hero-left p{color:#244165;margin-top:10px}
+.cta{display:flex;gap:12px;margin-top:18px}
+.btn{padding:12px 18px;border-radius:10px;font-weight:600;cursor:pointer;transition:var(--transition);border:none}
+.btn-primary{background:linear-gradient(90deg,var(--royal-blue),#2a73ff);color:var(--white);box-shadow:0 8px 24px rgba(31,111,235,0.18)}
+.btn-ghost{background:transparent;border:1px solid rgba(11,37,69,0.06);color:var(--deep-navy)}
+
+.hero .hero-right{background:linear-gradient(180deg,rgba(255,255,255,0.75),rgba(255,255,255,0.6));padding:16px;border-radius:12px}
+
+/* Services grid */
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:22px}
+.card{background:var(--white);padding:18px;border-radius:12px;box-shadow:var(--card-shadow);transition:var(--transition)}
+.card:hover{transform:translateY(-8px);box-shadow:0 18px 50px rgba(11,37,69,0.12)}
+.card .title{font-weight:600;margin-bottom:8px}
+.why-choose{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px;align-items:center}
+.counters{display:flex;gap:12px}
+.counter{background:linear-gradient(90deg,#fff,rgba(255,255,255,0.9));padding:14px;border-radius:10px;flex:1;text-align:center}
+.counter h3{margin:0;color:var(--royal-blue)}
+
+.testimonials{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:18px}
+.testimonial{padding:14px;border-radius:10px;background:linear-gradient(180deg,rgba(255,255,255,0.9),#fff);box-shadow:var(--glass-shadow)}
+
+/* Footer */
+.oab-footer{margin-top:28px;background:linear-gradient(180deg,var(--deep-navy),#0f2b52);color:rgba(255,255,255,0.95);padding:28px;border-radius:12px}
+.oab-footer .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.small{font-size:13px;opacity:0.9}
+
+/* Form Card */
+.form-card{max-width:520px;margin:36px auto;padding:24px;background:linear-gradient(180deg,rgba(255,255,255,0.9),#fff);border-radius:14px;box-shadow:var(--card-shadow)}
+.form-group{display:flex;flex-direction:column;margin-bottom:12px}
+.form-group label{font-weight:600;margin-bottom:6px}
+.form-group input{padding:12px;border-radius:10px;border:1px solid rgba(11,37,69,0.08);outline:none;transition:var(--transition)}
+.form-group input:focus{box-shadow:0 8px 20px rgba(31,111,235,0.06);border-color:rgba(31,111,235,0.18)}
+.password-row{display:flex;gap:8px;align-items:center}
+.pwd-toggle{background:transparent;border:none;cursor:pointer;color:var(--royal-blue)}
+.strength{height:8px;border-radius:6px;background:rgba(11,37,69,0.06);overflow:hidden}
+.strength > i{display:block;height:100%;width:0%;background:linear-gradient(90deg,var(--gold),#f7d27a);transition:width 280ms ease}
+
+/* Utilities */
+.hidden{display:none}
+.text-center{text-align:center}
+
+/* Responsive */
+@media(max-width:980px){
+  .oab-container{grid-template-columns:1fr}
+  .oab-sidebar{order:2;padding:18px}
+  .oab-header .inner{padding:12px}
+  .hero{grid-template-columns:1fr;}
+}
+@media(max-width:640px){
+  .nav-links{display:none}
+  .brand h1{font-size:16px}
+  .oab-header .menu-toggle{display:block}
+  .oab-sidebar{position:fixed;left:0;top:72px;bottom:0;width:260px;transform:translateX(-108%);transition:transform var(--transition);z-index:60}
+  .oab-sidebar.open{transform:translateX(0)}
+  .oab-main{padding:16px}
+}
+
+/* Small tweaks */
+.muted{color:#6b7b8f}
+.chip{display:inline-flex;gap:8px;align-items:center;padding:6px 10px;border-radius:999px;background:rgba(11,37,69,0.04)}
+
+/* Smooth animations */
+.fade-in{animation:fadeIn .6s ease both}
+@keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
